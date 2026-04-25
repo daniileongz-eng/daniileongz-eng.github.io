@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <nav >
+<a href="index.html">Inicio</a> 
+    </nav>
+
+
+<h1>Agendar cita</h1>
+
+<form id="formCita" class="card">
+<input type="text" id="nombre" placeholder="Nombre" required><br><br>
+<input type="date" required><br><br>
+<input type="time" required><br><br>
+
+<button class="btn">Agendar</button>
+</form>
+
+<p id="mensaje"></p>
+
+<script>
+document.getElementById("formCita").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let nombre = document.getElementById("nombre").value;
+
+    if(nombre.length < 3){
+        alert("Nombre muy corto");
+        return;
+    }
+
+    document.getElementById("mensaje").innerText = " Cita agendada correctamente";
+});
+</script>
+<h1>citas</h1>
+
+<script src="script.js"></script>
+</body>
+</html>
